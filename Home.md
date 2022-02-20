@@ -23,13 +23,13 @@ The aim of SkyChat is to create a space for a two-way chat over Bluetooth. Other
 
 ## Features Of SkyChat ?
 
-Users can
-* create an account
-* turn Bluetooth on/off
-* start a new two-way chat or continue previous chat
-* create a new group chat or chat in existing group
-* change profile settings
-* identify Available devices & Paired devices
+Users can,
+* Create an account
+* Turn Bluetooth on/off
+* Start a new two-way chat or continue previous chat
+* Create a new group chat or chat in existing group
+* Change profile settings
+* Identify Available devices & Paired devices
 * log out
 
 First of all users should create an account and log in to the app. Then they can start chats with their friends. These chats will be continue via Bluetooth. Bluetooth can be on or off at any time. All the previous two-way chats and group chats are visible under the CHATS. Users can find friends who are available at that time. Also they can create groups and each group has at least one Administrator. The Administrator of the group can send invitations to join to the group or if the users know group details, they can send requests to get joined with the required group.
