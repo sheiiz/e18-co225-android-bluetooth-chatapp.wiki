@@ -7,11 +7,11 @@ SkyChat is a Bluetooth based android chatting system. This project was created a
 3. E/18/329 - Nirasha Sewwandi
 
   ### Content
-1. [What Is SkyChat ?](wiki#what-is-skychat-)
-2. [What Technologies SkyChat Use ?](wiki#what-technologies-skychat-use-)
-3. [How Data Control Happens In SkyChat ?](wiki#how-data-conrol-happens-in-skychat-)
-4. [Features Of SkyChat ?](wiki#features-of-skychat-)
-5. [How To Use SkyChat ?](wiki#how-to-use-skychat-)
+1. [What Is SkyChat ?](#what-is-skychat-?)
+2. [What Technologies SkyChat Use ?](#what-technologies-skychat-use-?)
+3. [How Data Control Happens In SkyChat ?](#how-data-conrol-happens-in-skychat-?)
+4. [Features Of SkyChat ?](#features-of-skychat-?)
+5. [How To Use SkyChat ?](#how-to-use-skychat-?)
 
 
 ## What Is SkyChat ?
