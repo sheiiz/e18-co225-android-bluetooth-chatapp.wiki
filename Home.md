@@ -18,6 +18,9 @@ SkyChat is a Bluetooth-based android chatting system. This project was created a
 The aim of SkyChat is to create a space for a two-way chat over Bluetooth. Other than normal two-way chats it can also carry out group chats(channels) via Bluetooth.  
 
 ## What Technologies SkyChat Use ?
+* Android Studio
+* Java Language
+* Firebase
 
 ## How Data Control Happens In SkyChat ?
 
