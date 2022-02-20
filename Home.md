@@ -22,6 +22,9 @@ The aim of SkyChat is to create a space for a two-way chat over Bluetooth. Other
 ## How Data Control Happens In SkyChat ?
 
 ## Features Of SkyChat ?
+   This is basically a chatting app. By using this app users can chat with each other via Bluetooth. First of all users should create an account and log in to the app. Then they can start chats with their friends. Users can find friends who are available at that time. Also they can create groups and each group has at least one Administrator. The Administrator of the group can send invitations to join to the group or if the users know group details, they can send requests to get joined with the required group.
+   Another feature of this app is users can add a profile picture, about to their profile and change the user name according to their preferences.
+
 
 ## How To Use SkyChat ?
 
