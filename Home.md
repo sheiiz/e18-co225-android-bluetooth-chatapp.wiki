@@ -28,6 +28,9 @@ The programming language which is used to build this app is Java. It is now the 
 
 * Firebase
 
+Firebase is a Google-owned back-end service that provides app developers with a server-less back-end. It allows app developers to focus on the front-end by managing the back-end for them. There are numerous features and options available, including analytics, cloud functions, authentication, real-time databases, and storage.
+
+
 
 
 ## How Data Control Happens In SkyChat ?
@@ -66,7 +69,7 @@ Another feature of this app is users can add a profile picture and change the us
 
 4. After logging in, you can see previous conversations that you had with your friends.
 
-5. Bluetooth can be turned on and off using the Bluetooth icon in the top right corner.
+5. Bluetooth can be turned on and off at any time using the Bluetooth icon in the top right corner.
 
 <p align="center">
 <img src="https://user-images.githubusercontent.com/89646486/154857645-afe63c7c-ccec-49ff-bf70-b5890677419b.jpeg" width="220" height="350"></p>
