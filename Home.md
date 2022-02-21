@@ -3,11 +3,6 @@
 Bluetooth is a short-range wireless technology that is used to exchange data between devices over short distances using UHF radio waves from 2.402 to 2.48 GHz. This technology can be used as an alternative solution to exchange files with nearby portable devices without any internet connection or GSM(Global Systems for Mobiles). So, this technology is used to create this android chat app. The aim of SkyChat is to create a space for a two-way chat over Bluetooth. Other than normal two-way chats it can also carry out group chats(channels) via Bluetooth. The most important advantage of this chat app is it can be used to send messages when a user does not have wifi or any mobile data connection. Skychat is compatible with any device which has an android operating system.
 
 
-   ### Group Members
-1. E/18/010 - Avishka Abeywickrama
-2. E/18/203 - Shehan Madhusanka
-3. E/18/329 - Nirasha Sewwandi
-
   ### Content
 1. [What Is SkyChat ?](#what-is-skychat-?)
 2. [What Technologies SkyChat Use ?](#what-technologies-skychat-use-)
@@ -16,8 +11,10 @@ Bluetooth is a short-range wireless technology that is used to exchange data bet
 5. [How To Use SkyChat ?](#how-to-use-skychat-)
 
 
+
 ## What Is SkyChat ?
 The aim of SkyChat is to create a space for a two-way chat over Bluetooth. Other than normal two-way chats it can also carry out group chats(channels) via Bluetooth.  
+
 
 ## What Technologies SkyChat Use ?
 * Android Studio
@@ -28,11 +25,7 @@ Android Studio is an excellent tool for creating Android applications. Google's 
 
 The programming language which is used to build this app is Java. It is now the most popular language for developing Android apps. Because it is based on Android APIs and a large number of built-in Java libraries, it is one of the finest solutions for developing Android applications. As a result, Java aids in the development of applications in a timely and efficient manner.
 
-* Firebase
-
-Firebase is a Google-owned back-end service that provides app developers with a server-less back-end. It allows app developers to focus on the front-end by managing the back-end for them. There are numerous features and options available, including analytics, cloud functions, authentication, real-time databases, and storage.
-
-
+* SQLite
 
 
 ## How Data Control Happens In SkyChat ?
