@@ -1,4 +1,6 @@
-SkyChat is a Bluetooth-based android chatting system. This project was created as the final project of the CO225-Software Construction Module. 
+# SkyChat
+
+Bluetooth is a short-range wireless technology that is used to exchange data between devices over short distances using UHF radio waves from 2.402 to 2.48 GHz. This technology can be used as an alternative solution to exchange files with nearby portable devices without any internet connection or GSM(Global Systems for Mobiles). So, this technology is used to create this android chat app. The aim of SkyChat is to create a space for a two-way chat over Bluetooth. Other than normal two-way chats it can also carry out group chats(channels) via Bluetooth. The most important advantage of this chat app is it can be used to send messages when a user does not have wifi or any mobile data connection. Skychat is compatible with any device which has an android operating system.
 
 
    ### Group Members
