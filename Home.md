@@ -19,8 +19,16 @@ The aim of SkyChat is to create a space for a two-way chat over Bluetooth. Other
 
 ## What Technologies SkyChat Use ?
 * Android Studio
+
+Android Studio is an excellent tool for creating Android applications. Google's official development platform is called Android Studio. It includes code editing and debugging capabilities, as well as a user-friendly, intuitive interface and all of the tools needed to develop high-quality apps. We may find a wide range of graphic layouts and drag-and-drop features in this tool.
+
 * Java Language
+
+The programming language which is used to build this app is Java. It is now the most popular language for developing Android apps. Because it is based on Android APIs and a large number of built-in Java libraries, it is one of the finest solutions for developing Android applications. As a result, Java aids in the development of applications in a timely and efficient manner.
+
 * Firebase
+
+
 
 ## How Data Control Happens In SkyChat ?
 
@@ -33,7 +41,7 @@ Users can,
 * Create a new group chat or chat in an existing group
 * Change profile settings
 * Identify Available devices & Paired devices
-* log out
+* Log out
 
 First of all, users should create an account and log in to the app. Then they can start chats with their friends. These chats will continue via Bluetooth. Bluetooth can be on or off at any time. All the previous two-way chats and group chats are visible under the CHATS. Users can find friends who are available at that time. Also, they can create groups and each group has at least one Administrator. The Administrator of the group can send invitations to join the group or if the users know group details, they can send requests to get joined with the required group.
 
