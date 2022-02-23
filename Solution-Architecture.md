@@ -56,6 +56,9 @@ Responsibilities of repository classes are as follow,
 
 ## The flow of data through the system
 
+<p align="center">
+<img src="https://user-images.githubusercontent.com/89646486/155400527-36941917-aa32-4b60-b162-8eb3c8c05d0b.png" width="500" height="300"></p>
+
 
 ## Storage of data at various points in the system (temporary and permanent)
 
