@@ -1,6 +1,6 @@
 * Android studio
 <p align="left">
-<img src="https://user-images.githubusercontent.com/99035146/155410354-fc94b046-2743-4f70-b33b-67ede74d118a.png" width="200" height="90"></p>
+<img src="https://user-images.githubusercontent.com/99035146/155410354-fc94b046-2743-4f70-b33b-67ede74d118a.png" width="210" height="90"></p>
 
 Android Studio is an excellent development tool kit for creating Android applications. Google's official development platform is called Android Studio. It includes code editing and debugging capabilities, as well as a user-friendly, intuitive interface and all of the tools needed to develop high-quality apps. We may find a wide range of graphic layouts and drag-and-drop features in this tool. It provides tools for version control like GitHub.
 <p><br></p>
