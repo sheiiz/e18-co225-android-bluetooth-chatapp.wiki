@@ -1,1 +1,1 @@
-Wiki page for SkyChat
+**Wiki page for SkyChat**
