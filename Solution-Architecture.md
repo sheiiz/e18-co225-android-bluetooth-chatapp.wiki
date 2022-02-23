@@ -68,5 +68,8 @@ SQLite database management system stores data locally of this application at var
 <p align="center">
 <img src="https://user-images.githubusercontent.com/89646486/155397986-2a3dfa33-1751-4295-af0d-f4e583759613.svg" width="900" height="600"></p>
 
+First of all, users should create an account and log in to the app. Then they can start chats with their friends. These chats will continue via Bluetooth. Bluetooth can be on or off at any time. All the previous two-way chats and group chats are visible under the CHATS. Users can find friends who are available at that time. Also, they can create groups and each group has at least one Administrator. The Administrator of the group can send invitations to join the group or if the users know group details, they can send requests to get joined with the required group.
+
+Another feature of this app is users can add a profile picture and change the user name according to their preferences. All the Available devices and Paired devices can be seen under DEVICES. Users can log out from the account at any time.
 
 
