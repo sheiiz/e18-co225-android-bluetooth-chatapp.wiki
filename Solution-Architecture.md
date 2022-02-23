@@ -1,1 +1,57 @@
-/* ---- */
+## High-level system organization
+
+Introducing an architecture for this application will increase the app’s robustness and makes the app easier to test. The app architecture defines the boundaries between parts of the app and the responsibilities each part should carry out. So, each application should have at least two layers. They are the UI layer and data layer. Additionally, the domain layer is added to the application to simplify and reuse the interactions between the UI layer and the data layer.
+
+
+### UI layer
+
+The UI layer (or presentation layer) is responsible for displaying application data on the screen.  It also serves as the primary point of user interaction. The UI should refresh whenever the data changes, whether due to human engagement (for example, hitting a button) or external input (for example, a network response). It is a visual representation of the application state as retrieved from the data layer.
+
+There are two parts to the user interface layer:
+
+UI elements that appear on the screen to display data. Views or Jetpack Compose functions can be used to create these items.
+ViewModel classes are state holders that store data, show it to the user interface, and handle logic.
+
+The actions performed by the UI layer are as follows,
+
+* Consume app data and transform it into data the UI can easily render.
+* Consume UI-renderable data and transform it into UI elements for presentation to the user.
+* Consume user input events from those assembled UI elements and reflect their effects in the UI data as needed.
+* Repeat steps 1 through 3 for as long as necessary.
+
+
+### Domain layer
+
+The domain layer is an optional layer and it lays between the UI layer and the data layer. It encapsulates complex business logic or simple business logic that is reused by multiple ViewModels.
+
+It provides several advantages to the system. They are,
+
+* It avoids code duplication.
+* It improves readability in classes that use domain layer classes.
+* It improves the testability of the app.
+* It avoids large classes by allowing you to split responsibilities.
+
+
+
+### Data layer
+
+
+The data layer contains application data and business logic. This business logic gives value to the application. It determines how application data must be created, stored, and changed. It is made up of real-world business rules.
+
+The data layer contains repositories that contain zero to many sources. Two repository classes have been created to handle data in the application. 
+
+
+Responsibilities of repository classes are as follow,
+
+* Exposing data to the rest of the app.
+* Centralizing changes to the data.
+* Resolving conflicts between multiple data sources.
+* Abstracting sources of data from the rest of the app.
+* Containing business logic.
+
+
+
+## The flow of data through the system
+
+
+
