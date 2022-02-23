@@ -3,6 +3,9 @@
 Introducing an architecture for this application will increase the app’s robustness and makes the app easier to test. The app architecture defines the boundaries between parts of the app and the responsibilities each part should carry out. So, each application should have at least two layers. They are the UI layer and data layer. Additionally, the domain layer is added to the application to simplify and reuse the interactions between the UI layer and the data layer.
 
 
+<p align="center">
+<img src="https://user-images.githubusercontent.com/89646486/155401012-2e10dc55-3003-4282-a23c-8fb120d2d198.png" width="500" height="300"></p>
+
 
 ### UI layer
 
