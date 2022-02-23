@@ -57,4 +57,14 @@ Responsibilities of repository classes are as follow,
 ## The flow of data through the system
 
 
+## Storage of data at various points in the system (temporary and permanent)
+
+
+SQLite database management system stores data locally of this application at various points. Android saves your database in the private folder of your app, much like it saves files on the device's internal storage. Because this region is not accessible by default to other apps or the user, your data is safe. 
+
+
+## The flow of control through the system
+![SkyChat App Activities](https://user-images.githubusercontent.com/89646486/155397986-2a3dfa33-1751-4295-af0d-f4e583759613.svg)
+
+
 
