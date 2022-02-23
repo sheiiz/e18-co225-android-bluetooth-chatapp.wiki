@@ -54,20 +54,6 @@ Responsibilities of repository classes are as follow,
 * Containing business logic.
 <p><br></p>
 
-
-
-## The flow of data through the system
-
-<p align="center">
-<img src="https://user-images.githubusercontent.com/89646486/155400527-36941917-aa32-4b60-b162-8eb3c8c05d0b.png" width="500" height="300"></p>
-<p><br></p>
-
-## Storage of data at various points in the system (temporary and permanent)
-
-
-SQLite database management system stores data locally of this application at various points. Android saves your database in the private folder of your app, much like it saves files on the device's internal storage. Because this region is not accessible by default to other apps or the user, your data is safe. 
-<p><br></p>
-
 ## The flow of control through the system
 
 <p align="center">
@@ -76,5 +62,17 @@ SQLite database management system stores data locally of this application at var
 First of all, users should create an account and log in to the app. Then they can start chats with their friends. These chats will continue via Bluetooth. Bluetooth can be on or off at any time. All the previous two-way chats and group chats are visible under the CHATS. Users can find friends who are available at that time. Also, they can create groups and each group has at least one Administrator. The Administrator of the group can send invitations to join the group or if the users know group details, they can send requests to get joined with the required group.
 
 Another feature of this app is users can add a profile picture and change the user name according to their preferences. All the Available devices and Paired devices can be seen under DEVICES. Users can log out from the account at any time.
+<p><br></p>
 
+## The flow of data through the system
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/89646486/155400527-36941917-aa32-4b60-b162-8eb3c8c05d0b.png" width="500" height="300"></p>
+<p><br></p>
+
+
+## Storage of data
+
+SQLite database management system stores data locally of this application at various points. Android saves your database in the private folder of your app, much like it saves files on the device's internal storage. Because this region is not accessible by default to other apps or the user, your data is safe. 
+<p><br></p>
 
