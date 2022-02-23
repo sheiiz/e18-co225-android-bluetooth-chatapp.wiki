@@ -27,6 +27,8 @@ The programming language which is used to build this app is Java. It is now the 
 
 * SQLite
 
+SQLite is a relational database management system implemented as a software library. In terms of setup, database administration, and required resources, the lite in SQLite stands for "lightweight." Self-contained, serverless, zero-configuration, and transactional are some of SQLite's notable features. For tables, SQLite uses dynamic types. It indicates that any value, regardless of data type, can be stored in any column. SQLite allows several database files to be accessed at the same time using a single database connection. This adds a number of useful functionality, such as connecting tables across databases or copying data between databases with a single query. SQLite can create in-memory databases that are extremely quick to work with.
+
 
 ## How Data Control Happens In SkyChat ?
 
