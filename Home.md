@@ -13,25 +13,6 @@ So, this technology is used to create this android chat application. The aim of 
 5. [How To Use SkyChat ?](#how-to-use-skychat-)
 
 
-
-## What Is SkyChat ?
-The aim of SkyChat is to create a space for a two-way chat over Bluetooth. Other than normal two-way chats it can also carry out group chats(channels) via Bluetooth.  
-
-
-## What Technologies SkyChat Use ?
-* Android Studio
-
-Android Studio is an excellent tool for creating Android applications. Google's official development platform is called Android Studio. It includes code editing and debugging capabilities, as well as a user-friendly, intuitive interface and all of the tools needed to develop high-quality apps. We may find a wide range of graphic layouts and drag-and-drop features in this tool.
-
-* Java Language
-
-The programming language which is used to build this app is Java. It is now the most popular language for developing Android apps. Because it is based on Android APIs and a large number of built-in Java libraries, it is one of the finest solutions for developing Android applications. As a result, Java aids in the development of applications in a timely and efficient manner.
-
-* SQLite
-
-SQLite is a relational database management system implemented as a software library. In terms of setup, database administration, and required resources, the lite in SQLite stands for "lightweight." Self-contained, serverless, zero-configuration, and transactional are some of SQLite's notable features. For tables, SQLite uses dynamic types. It indicates that any value, regardless of data type, can be stored in any column. SQLite allows several database files to be accessed at the same time using a single database connection. This adds a number of useful functionality, such as connecting tables across databases or copying data between databases with a single query. SQLite can create in-memory databases that are extremely quick to work with.
-
-
 ## How Data Control Happens In SkyChat ?
 
 ## Features Of SkyChat ?
