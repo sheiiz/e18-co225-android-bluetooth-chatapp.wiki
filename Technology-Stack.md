@@ -1,4 +1,4 @@
-* Android studio
+* **Android studio**
 <p align="left">
 <img src="https://user-images.githubusercontent.com/99035146/155410354-fc94b046-2743-4f70-b33b-67ede74d118a.png" width="210" height="90"></p>
 
@@ -6,7 +6,7 @@ Android Studio is an excellent development tool kit for creating Android applica
 <p><br></p>
 
 
-* Java programming language
+* **Java programming language**
 <p align="left">
 <img src="https://user-images.githubusercontent.com/99035146/155407441-d4208153-af5d-4be6-b6f5-6e86ba442e1f.png" width="98" height="150"></p>
 
@@ -14,7 +14,7 @@ The programming language which is used to build this app is Java. It is platform
 <p><br></p>
 
 
-* XML(Extensible Markup Language)
+* **XML(Extensible Markup Language)**
 <p align="left">
 <img src="https://user-images.githubusercontent.com/73390233/155400141-c4ce74ca-e274-46b6-85d3-3580dc9f2c82.png" width="140" height="140"></p>
 
@@ -22,7 +22,7 @@ Extensible Markup Language (XML) is a text format derived from SGML that is simp
 <p><br></p>
 
 
-* Bluetooth API
+* **Bluetooth API**
 <p align="left">
 <img src="https://user-images.githubusercontent.com/99035146/155408199-302cb3d2-4912-49c5-b021-764fd8cf9d5f.png" width="140" height="130"></p>
 
@@ -30,7 +30,7 @@ The Android platform includes support for the Bluetooth network stack, which all
 <p><br></p>
 
 
-* SQLite
+* **SQLite**
 <p align="left">
 <img src="https://user-images.githubusercontent.com/99035146/155408583-c690b67a-2d59-4735-af75-3e3daa3a57be.png" width="160" height="95"></p>
 
