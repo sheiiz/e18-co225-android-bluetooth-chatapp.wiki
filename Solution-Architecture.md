@@ -66,7 +66,7 @@ SQLite database management system stores data locally of this application at var
 ## The flow of control through the system
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/89646486/155397986-2a3dfa33-1751-4295-af0d-f4e583759613.svg" width="800" height="600"></p>
+<img src="https://user-images.githubusercontent.com/89646486/155397986-2a3dfa33-1751-4295-af0d-f4e583759613.svg" width="900" height="600"></p>
 
 
 
