@@ -1,4 +1,4 @@
-## The application content of our android chat app is as follows, 
+## Features Of SkyChat 
 
 * Android users can chat with each other via Bluetooth.
 * Users can turn on Bluetooth and find the paired devices and available devices and connect with each other.
