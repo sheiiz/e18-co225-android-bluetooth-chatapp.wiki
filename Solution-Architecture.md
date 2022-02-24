@@ -92,14 +92,14 @@ Responsibilities of repository classes are as follow,
 
 <p><br></p>
 
-## Flow of data through the system
+## Flow of data through the system & Storage
 <p align="center">
 <img src="https://user-images.githubusercontent.com/99035146/155561092-785ae042-1255-48c0-a86e-98bade5d7858.png" width="700" height="300"></p>
-<p><br></p>
 
+When considering a single user, at the account creation stage user's data will store in the local database. And then he/she can have two-way chats and group chats.
+When two users start chatting, the chat history will store in the database locally on each user's side.
+When group chats come into the picture, the chat history of that group chat will store in each group member's local database.
+On the other hand, when a user opens a previous chat the system will get that chat history from the database and show it in the UI.
+That's how the data flow happens through the application.
 
-## Storage of data
-
-SQLite database management system stores data locally of this application at various points. Android saves your database in the private folder of your app, much like it saves files on the device's internal storage. Because this region is not accessible by default to other apps or the user, your data is safe. 
-<p><br></p>
 
