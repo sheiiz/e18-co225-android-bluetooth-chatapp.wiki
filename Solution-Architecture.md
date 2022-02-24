@@ -3,10 +3,10 @@
 Introducing an architecture for this application will increase the app’s robustness and makes the app easier to test. The app architecture defines the boundaries between parts of the app and the responsibilities each part should carry out. So, each application should have at least two layers. They are the UI layer and data layer. Additionally, the domain layer is added to the application to simplify and reuse the interactions between the UI layer and the data layer.
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/99035146/155560344-0fcbfeb3-bbba-4610-acea-690e95e5a7e9.png" width="550" height="300"></p>
+<img src="https://user-images.githubusercontent.com/99035146/155584595-16968d84-3d48-453c-8735-7d196cac75ad.png" width="600" height="300"></p>
 
 
->### Presentation Layer
+>### UI/Presentation Layer
 
 The UI layer (or presentation layer) is responsible for displaying application data on the screen.  It also serves as the primary point of user interaction. The UI should refresh whenever the data changes, whether due to human engagement (for example, hitting a button) or external input (for example, a network response). It is a visual representation of the application state as retrieved from the data layer.
 
