@@ -54,10 +54,9 @@ Responsibilities of repository classes are as follow,
 * Containing business logic.
 <p><br></p>
 
-## The flow of control through the system
-
+## Flow of control through the system
 <p align="center">
-<img src="https://user-images.githubusercontent.com/89646486/155397986-2a3dfa33-1751-4295-af0d-f4e583759613.svg" width="900" height="600"></p>
+<img src="https://user-images.githubusercontent.com/99035146/155556016-16f6fb41-1a72-4d4d-9fc4-8fcb0a4ab2e6.svg" width="900" height="600"></p>
 
 1. Welcome SkyChat
       - Users who already registered with the app can sign in with their email and password.    
@@ -94,7 +93,7 @@ Responsibilities of repository classes are as follow,
 
 <p><br></p>
 
-## The flow of data through the system
+## Flow of data through the system
 
 <p align="center">
 <img src="https://user-images.githubusercontent.com/73390233/155537777-a4808711-bbf3-4ac7-b337-fa3eb8067b12.png" width="600" height="300"></p>
