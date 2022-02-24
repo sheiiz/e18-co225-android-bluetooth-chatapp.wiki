@@ -59,9 +59,39 @@ Responsibilities of repository classes are as follow,
 <p align="center">
 <img src="https://user-images.githubusercontent.com/89646486/155397986-2a3dfa33-1751-4295-af0d-f4e583759613.svg" width="900" height="600"></p>
 
-First of all, users should create an account and log in to the app. Then they can start chats with their friends. These chats will continue via Bluetooth. Bluetooth can be on or off at any time. All the previous two-way chats and group chats are visible under the CHATS. Users can find friends who are available at that time. Also, they can create groups and each group has at least one Administrator. The Administrator of the group can send invitations to join the group or if the users know group details, they can send requests to get joined with the required group.
+1. Welcome SkyChat
+      - Users who already registered with the app can sign in with their email and password.    
+2. Create a new account 
+     - Users who don’t have an account can create a one using their email and a password.  
+3. Chats and Menu bar 
+     - All the previous two-way conversations are visible under the CHAT section. 
+     - By pressing the Bluetooth icon on the menu bar users can switch on/off Bluetooth on his/her device at any time.  
+     - “Create new group”, “Settings” and “Exit” options are visible under more option. 
+4. Create a new group 
+     - A user can create a new group by setting a group name and a group icon. 
+     - The user who created the group will become an administrator of that group.
+5. Change user settings  
+     - Under this section users can change their profile details.
+6. Group Chats 
+     - All the group chats are listed in here. 
+     - User can select a group chat and start chatting.
+7. Devices
+     - All the paired and available devices are shown in here.  
+     - Two options are available for a user to scan available devices and make him/her discoverable to others.
+8. Single-chat screen 
+     - UI for a single chat. Using the bottom section users can type their message and send.
+9. Request to join a group 
+     - All the groups which a particular paired user member of are visible under this section.
+     - Using “Request” option users can request to join that group.
+10. Group-chat screen
+     - UI for a group chat. Also, Similar to the single-chat UI.  
+     - “Send invitations”, “Scan users” and “Exit” options are listed under more option tab.
+11. Send Invitations 
+     - Only accessible to group administrations. 
+     - A group admin can send invitations to his/her paired devices to join that particular group.  
+12. Scan users
+     - Among the group members, Who are in the range and who are out of the range are listed on this windows.
 
-Another feature of this app is users can add a profile picture and change the user name according to their preferences. All the Available devices and Paired devices can be seen under DEVICES. Users can log out from the account at any time.
 <p><br></p>
 
 ## The flow of data through the system
