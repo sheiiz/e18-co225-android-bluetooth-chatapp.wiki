@@ -6,7 +6,7 @@ Introducing an architecture for this application will increase the app’s robus
 <img src="https://user-images.githubusercontent.com/99035146/155560344-0fcbfeb3-bbba-4610-acea-690e95e5a7e9.png" width="550" height="300"></p>
 
 
->### UI layer
+>### Presentation Layer
 
 The UI layer (or presentation layer) is responsible for displaying application data on the screen.  It also serves as the primary point of user interaction. The UI should refresh whenever the data changes, whether due to human engagement (for example, hitting a button) or external input (for example, a network response). It is a visual representation of the application state as retrieved from the data layer.
 
