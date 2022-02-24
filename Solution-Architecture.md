@@ -2,9 +2,8 @@
 
 Introducing an architecture for this application will increase the app’s robustness and makes the app easier to test. The app architecture defines the boundaries between parts of the app and the responsibilities each part should carry out. So, each application should have at least two layers. They are the UI layer and data layer. Additionally, the domain layer is added to the application to simplify and reuse the interactions between the UI layer and the data layer.
 
-
 <p align="center">
-<img src="https://user-images.githubusercontent.com/89646486/155401012-2e10dc55-3003-4282-a23c-8fb120d2d198.png" width="500" height="300"></p>
+<img src="https://user-images.githubusercontent.com/99035146/155560344-0fcbfeb3-bbba-4610-acea-690e95e5a7e9.png" width="550" height="300"></p>
 
 
 >### UI layer
@@ -94,9 +93,8 @@ Responsibilities of repository classes are as follow,
 <p><br></p>
 
 ## Flow of data through the system
-
 <p align="center">
-<img src="https://user-images.githubusercontent.com/73390233/155537777-a4808711-bbf3-4ac7-b337-fa3eb8067b12.png" width="600" height="300"></p>
+<img src="https://user-images.githubusercontent.com/99035146/155561092-785ae042-1255-48c0-a86e-98bade5d7858.png" width="700" height="300"></p>
 <p><br></p>
 
 
