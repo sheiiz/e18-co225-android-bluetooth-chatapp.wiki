@@ -1,3 +1,5 @@
+# SkyChat
+
 
 Bluetooth is a short-range wireless technology that is used to exchange data between devices over short distances using UHF radio waves from 2.402 to 2.48 GHz. This technology can be used as an alternative solution to exchange files with nearby portable devices without any internet connection or GSM(Global System for Mobiles). 
 
