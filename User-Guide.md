@@ -13,7 +13,7 @@ On the welcome to SkyChat page, if you already have an account you can log in to
 If you do not have an account click on the “Don’t have an account?”  to complete the process. 
 
 <p align="left">
-<img src="https://user-images.githubusercontent.com/73390233/169138255-64a47d6e-0bca-4fd1-aac4-ecffdacaaa5c.jpg" width="250" height="400"></p>
+<img src="https://user-images.githubusercontent.com/73390233/169138255-64a47d6e-0bca-4fd1-aac4-ecffdacaaa5c.jpg" width="220" height="400"></p>
 
 
 
@@ -25,7 +25,7 @@ On the create a new account page insert your username and desired password. By c
 If you already have an account click on the “Already have an account” to input your username and password.
 
 <p align="left">
-<img src="https://user-images.githubusercontent.com/73390233/169139083-7041cc43-854a-49a0-aa9e-b9175189c97e.jpg" width="250" height="400"></p>
+<img src="https://user-images.githubusercontent.com/73390233/169139083-7041cc43-854a-49a0-aa9e-b9175189c97e.jpg" width="220" height="400"></p>
 
 
 
@@ -62,11 +62,11 @@ Also, you can add a new chat by clicking on one of the paired devices listed und
      
 
 <p align="left">
-<img src="https://user-images.githubusercontent.com/73390233/169140292-ce18e0ce-a6ae-4f92-b338-c932be3863ff.jpg" width="250" height="400"></p>
+<img src="https://user-images.githubusercontent.com/73390233/169140292-ce18e0ce-a6ae-4f92-b338-c932be3863ff.jpg" width="220" height="400"></p>
 
 
 <p align="left">
-<img src="https://user-images.githubusercontent.com/73390233/169140632-9d677639-720f-4fa1-bf8e-44aabd9b9700.jpg" width="250" height="400"></p>
+<img src="https://user-images.githubusercontent.com/73390233/169140632-9d677639-720f-4fa1-bf8e-44aabd9b9700.jpg" width="220" height="400"></p>
 
 
 
@@ -79,7 +79,7 @@ This fragment contains the group chats of which a particular user is a member.
 You can also start a new group chat by clicking the create a new group in the more option.
 
 <p align="left">
-<img src="https://user-images.githubusercontent.com/73390233/169140891-d14dfbb1-758d-4f38-a0e4-c5891948c204.jpg" width="250" height="400"></p>
+<img src="https://user-images.githubusercontent.com/73390233/169140891-d14dfbb1-758d-4f38-a0e4-c5891948c204.jpg" width="220" height="400"></p>
 
 
 
@@ -96,7 +96,7 @@ SCAN FOR DEVICES  - scan the devices nearby and list them under paired devices o
 MAKE DISCOVERABLE - on the visibility of the device for 300 milliseconds
 
 <p align="left">
-<img src="https://user-images.githubusercontent.com/73390233/169141024-47d9c435-f44e-4baf-90da-bc2bd3c18036.jpg" width="250" height="400"></p>
+<img src="https://user-images.githubusercontent.com/73390233/169141024-47d9c435-f44e-4baf-90da-bc2bd3c18036.jpg" width="220" height="400"></p>
 
 
 
@@ -105,7 +105,7 @@ MAKE DISCOVERABLE - on the visibility of the device for 300 milliseconds
 This consists of three options.
                
 <p align="left">
-<img src="https://user-images.githubusercontent.com/73390233/169141221-94b83c37-cf28-48e4-92a1-92c494f627c4.jpg" width="250" height="400"></p>
+<img src="https://user-images.githubusercontent.com/73390233/169141221-94b83c37-cf28-48e4-92a1-92c494f627c4.jpg" width="220" height="400"></p>
 
 
 
@@ -115,7 +115,7 @@ Using this user can create a new group chat. By clicking on the image, the user 
 
 
 <p align="left">
-<img src="https://user-images.githubusercontent.com/73390233/169141319-1ece71db-29cf-4ea0-8634-756805e0f9f8.jpg" width="250" height="400"></p>
+<img src="https://user-images.githubusercontent.com/73390233/169141319-1ece71db-29cf-4ea0-8634-756805e0f9f8.jpg" width="220" height="400"></p>
 
 
 
@@ -127,7 +127,7 @@ Using this user can create a new group chat. By clicking on the image, the user 
 Users can change the settings of their accounts by setting a new username and a new password.
 
 <p align="left">
-<img src="https://user-images.githubusercontent.com/73390233/169141558-8c185cfe-b295-4ce6-98f2-460b6c68da95.jpg" width="250" height="400"></p>
+<img src="https://user-images.githubusercontent.com/73390233/169141558-8c185cfe-b295-4ce6-98f2-460b6c68da95.jpg" width="220" height="400"></p>
 
 ### > Exit
 
