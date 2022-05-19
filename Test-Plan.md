@@ -66,7 +66,7 @@ Change settings - the user is able to change the settings (username and password
 
 ## Test tools 
 
-Android studio debug tool
+USB debugging
 
 App inspector
 
