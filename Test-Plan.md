@@ -45,8 +45,6 @@ Log out - exit from the application
 
 Two-way chat - the user can send messages to another user
 
-Group chat - the multiple users can chat simultaneously
-
 Verify that the chat application saves their chat history
 
 Whether a user can chat in any language and also user can send emoticons
