@@ -6,69 +6,40 @@ The chat application will be the interpreter to bring people and ideas together.
 
 ## Test Items
  
-User account
-
-Register a new account
-
-Create a new group chat 
-
-Two way chatting
-
-Group chatting
-
-Available devices
-
-Paired devices
-
-Change user settings
-
-Log in
-
-Log out
-
+* User account
+* Register a new account
+* Create a new group chat 
+* Two way chatting
+* Group chatting
+* Available devices
+* Paired devices
+* Change user settings
+* Log in
+* Log out
 
 
 ## Tested features
 
-The application is launched without any crashes.
-
-Verify that Bluetooth should be available for the chat functionality.
-
-Status - verify that the status of the user is changing or not
-
-Create an account - the user can create a new account to use the chat 
-application.
-
-Log in - log in to the application
-
-Log out - exit from the application
-
-Two-way chat - the user can send messages to another user
-
-Verify that the chat application saves their chat history
-
-Whether a user can chat in any language and also user can send emoticons
-
-Whether the user is able to use the copy and paste functionality in the application.
-
-List available devices - when Bluetooth is enabled list all the nearby available devices
-
-List paired devices - when Bluetooth is enabled list all the nearby paired devices
-
-Create a new group - the user is able to create a chat group or not
-
-Change settings - the user is able to change the settings (username and password) 
-
-
-
-
+* The application is launched without any crashes.
+* Verify that Bluetooth should be available for the chat functionality.
+* Status - verify that the status of the user is changing or not
+* Create an account - the user can create a new account to use the chat application.
+* Log in - log in to the application
+* Log out - exit from the application
+* Two-way chat - the user can send messages to another user
+* Verify that the chat application saves their chat history
+* Whether a user can chat in any language and also user can send emoticons
+* Whether the user is able to use the copy and paste functionality in the application.
+* List available devices - when Bluetooth is enabled list all the nearby available devices
+* List paired devices - when Bluetooth is enabled list all the nearby paired devices
+* Create a new group - the user is able to create a chat group or not
+* Change settings - the user is able to change the settings (username and password) 
 
 
 ## Test tools 
 
-USB debugging
-
-App inspector
+* USB debugging
+* App inspector
 
 
 
